@@ -63,7 +63,7 @@ export default function Cadastro(){
                 <div className="botoesCadastro">
                     <div className="check-box-termos">
                         <input type="checkbox" checked={marcado} onChange={(e) => setMarcado(e.target.checked)} />
-                        <label>Li e aceito os <Link to="/termos">Termos De Uso</Link></label>
+                        <label>Li e aceito os <Link to="/termos" rel="noopener noreferrer">Termos De Uso</Link></label>
                     </div>
                     <button className="cadastroBTT" disabled={!marcado} onClick={() => cadastrar()}>Cadastrar</button>
                     <div className="loginLink">
